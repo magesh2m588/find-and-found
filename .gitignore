@@ -1,0 +1,56 @@
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+backend/.env
+frontend/.env.local
+backend/.env.local
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Model cache - downloaded automatically
+backend/.cache/
+
+# Uploaded runtime images
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
